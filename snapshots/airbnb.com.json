@@ -67,6 +67,8 @@
       "Disallow: /users/profile",
       "Disallow: /api/v3/LandingPageStaysQuery",
       "Disallow: /s/*/*",
+      "Disallow: /s?",
+      "Disallow: /s/*?",
       "Disallow: /things-to-do/places",
       "Disallow: /rooms/",
       "Disallow: /experiences/"
@@ -136,6 +138,8 @@
       "Disallow: /users/profile",
       "Disallow: /api/v3/LandingPageStaysQuery",
       "Disallow: /s/*/*",
+      "Disallow: /s?",
+      "Disallow: /s/*?",
       "Disallow: /things-to-do/places"
     ],
     "ClaudeBot": [
@@ -203,6 +207,8 @@
       "Disallow: /users/profile",
       "Disallow: /api/v3/LandingPageStaysQuery",
       "Disallow: /s/*/*",
+      "Disallow: /s?",
+      "Disallow: /s/*?",
       "Disallow: /things-to-do/places",
       "Disallow: /rooms/",
       "Disallow: /experiences/",
@@ -280,6 +286,8 @@
       "Disallow: /users/profile",
       "Disallow: /api/v3/LandingPageStaysQuery",
       "Disallow: /s/*/*",
+      "Disallow: /s?",
+      "Disallow: /s/*?",
       "Disallow: /things-to-do/places"
     ],
     "MistralAI-Training": [
@@ -347,6 +355,8 @@
       "Disallow: /users/profile",
       "Disallow: /api/v3/LandingPageStaysQuery",
       "Disallow: /s/*/*",
+      "Disallow: /s?",
+      "Disallow: /s/*?",
       "Disallow: /things-to-do/places"
     ],
     "PerplexityBot": [
@@ -411,6 +421,8 @@
       "Disallow: /users/profile",
       "Disallow: /api/v3/LandingPageStaysQuery",
       "Disallow: /s/*/*",
+      "Disallow: /s?",
+      "Disallow: /s/*?",
       "Disallow: /things-to-do/places",
       "Disallow: /rooms/",
       "Disallow: /experiences/"
